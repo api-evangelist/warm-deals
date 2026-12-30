@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Warm.Deals is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://warm.deals/
+Warm.Deals is an AI sales platform for small and mid-sized businesses that finds B2B customers and contacts them on the user's behalf. It searches its own database of real business locations plus the live web, extracts public emails and phones from company websites with provenance for each field, writes personalized outreach in each prospect's language across email, Telegram, SMS, WhatsApp and voice, answers replies and books meetings, and offers a free marketing audit, built-in CRM and analytics. Developers get a REST API, Python and TypeScript SDKs, webhooks and an MCP server for AI assistants. The service is operated by Denha Nexus s.r.o., registered in Bratislava, Slovak Republic.
+
+**Areas:** Company · Sales · Lead Generation · B2B · Outreach · CRM · Artificial Intelligence · Marketing
+
+## Warm.Deals on APIs.io
+
+Everything profiled for Warm.Deals is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/warm-deals/](https://apis.io/providers/warm-deals/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Warm.Deals API](https://apis.io/apis/warm-deals/warm-deals-api/) — REST API for programmatically pushing leads, launching outreach campaigns and syncing Warm.Deals data with a CRM, authenticated with an API key and backed…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Warm Deals Webhooks](https://apis.io/asyncapis/warm-deals/warm-deals-webhooks/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Warm.Deals Authentication](https://apis.io/security/warm-deals/warm-deals-authentication/)
+- [Warm.Deals Domain Security](https://apis.io/security/warm-deals/warm-deals-domain-security/)
+- [Warm.Deals Trust Center](https://apis.io/security/warm-deals/warm-deals-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Warm.Deals Scopes](https://apis.io/scopes/warm-deals/warm-deals-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Warm.Deals Plans Pricing](https://apis.io/plans/warm-deals/warm-deals-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Warm.Deals Rate Limits](https://apis.io/rate-limits/warm-deals/warm-deals-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://warm.deals/)
+- [Documentation](https://warm.deals/developers)
+- [Getting started](https://warm.deals/help/getting-started)
+- [API reference](https://warm.deals/developers/api)
+- [Pricing](https://warm.deals/pricing)
+- [Sign up](https://warm.deals/register)
+- [Support](https://warm.deals/help)
+- [Changelog](https://warm.deals/developers/changelog)
+- [Blog](https://warm.deals/blog)
+- [Trust centre](https://warm.deals/trust)
+- [Terms of service](https://warm.deals/terms)
+- [Privacy policy](https://warm.deals/privacy)
+- [Status](https://warm.deals/status)
+
+## API Evangelist rating
+
+**Kin Score 51.6** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 39.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 62.8 |
+| Access clarity | 65.5 |
+
+**Agent readiness 43.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/warm-deals/](https://apis.io/providers/warm-deals/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Warm.Deals: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/warm-deals/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
